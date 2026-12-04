@@ -1,0 +1,7 @@
+{
+  "name": "nohello-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Лендинг PrivetNet (nohello.manypon.ru) со своей админкой и анонимной статистикой",
+  "engines": { "node": ">=20" }
+}

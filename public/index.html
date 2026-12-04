@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PrivetNet — не пиши просто «Привет»</title>
+<meta name="description" content="Сразу пиши по делу. Это сэкономит время, не раздражает и делает общение комфортнее.">
+<meta name="theme-color" content="#0b0910">
+<meta property="og:title" content="PrivetNet — не пиши просто «Привет»">
+<meta property="og:description" content="Сразу пиши по делу. Это сэкономит время, не раздражает и делает общение комфортнее.">
+<meta property="og:type" content="website">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/montserrat.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#b9a3ff"/>
+      <stop offset="1" stop-color="#7d5cf2"/>
+    </linearGradient>
+  </defs>
+  <symbol id="i-logo" viewBox="0 0 48 48">
+    <path d="M10 5h28a7 7 0 0 1 7 7v16a7 7 0 0 1-7 7H25l-10 8v-8h-5a7 7 0 0 1-7-7V12a7 7 0 0 1 7-7z" fill="none" stroke="url(#g)" stroke-width="4" stroke-linejoin="round"/>
+    <circle cx="17" cy="20" r="2.6" fill="url(#g)"/>
+    <rect x="23" y="17.8" width="10" height="4.4" rx="2.2" fill="url(#g)"/>
+  </symbol>
+  <symbol id="i-alert" viewBox="0 0 32 32">
+    <circle cx="16" cy="16" r="16" fill="url(#g)"/>
+    <rect x="14.2" y="7.5" width="3.6" height="11.5" rx="1.8" fill="#0d0a18"/>
+    <circle cx="16" cy="23.3" r="2.1" fill="#0d0a18"/>
+  </symbol>
+  <symbol id="i-check" viewBox="0 0 32 32">
+    <circle cx="16" cy="16" r="16" fill="url(#g)"/>
+    <path d="M9 16.5l4.8 4.8L23 11.5" fill="none" stroke="#0d0a18" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-star" viewBox="0 0 24 24">
+    <path d="M12 1.8l3 6.5 7.1.8-5.3 4.8 1.5 7-6.3-3.6-6.3 3.6 1.5-7L1.9 9.1l7.1-.8z" fill="url(#g)" stroke="url(#g)" stroke-width="1.2" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-bolt" viewBox="0 0 24 24">
+    <path d="M13.5 1.5L4 14h6.2l-1.2 8.5L20 9.5h-6.4z" fill="url(#g)" stroke="url(#g)" stroke-width="1.4" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-people" viewBox="0 0 24 24">
+    <circle cx="12" cy="7" r="3.4" fill="url(#g)"/>
+    <path d="M5.8 19.5c0-3.6 2.6-6 6.2-6s6.2 2.4 6.2 6z" fill="url(#g)"/>
+    <circle cx="4.6" cy="9.6" r="2.3" fill="url(#g)" opacity=".8"/>
+    <circle cx="19.4" cy="9.6" r="2.3" fill="url(#g)" opacity=".8"/>
+    <path d="M0.8 18c0-2.6 1.6-4.4 4-4.4 .9 0 1.7.2 2.3.6-1.2 1-1.9 2.2-2.2 3.8zM23.2 18c0-2.6-1.6-4.4-4-4.4-.9 0-1.7.2-2.3.6 1.2 1 1.9 2.2 2.2 3.8z" fill="url(#g)" opacity=".8"/>
+  </symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24">
+    <path d="M12 21.3s-8.2-5-10.2-10C.4 7.6 2.6 3.8 6.4 3.8c2.2 0 3.9 1.1 5.6 3.2 1.7-2.1 3.4-3.2 5.6-3.2 3.800 0 6 3.800 4.600 7.500-2 5-10.200 10-10.200 10z" fill="url(#g)"/>
+  </symbol>
+  <symbol id="i-box" viewBox="0 0 24 24">
+    <rect x="2" y="3" width="20" height="6" rx="1.8" fill="url(#g)"/>
+    <path d="M3.600 10.500h16.800v8.200a2.300 2.300 0 0 1-2.300 2.300H5.900a2.300 2.300 0 0 1-2.300-2.300z" fill="url(#g)"/>
+    <rect x="8.500" y="12.800" width="7" height="2.600" rx="1.300" fill="#0d0a18"/>
+  </symbol>
+  <symbol id="i-x" viewBox="0 0 16 16">
+    <path d="M3 3l10 10M13 3L3 13" stroke="url(#g)" stroke-width="2.600" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="i-info" viewBox="0 0 24 24">
+    <circle cx="12" cy="12" r="10" fill="none" stroke="#a78bfa" stroke-width="1.800"/>
+    <rect x="11" y="10.500" width="2" height="6.500" rx="1" fill="#a78bfa"/>
+    <circle cx="12" cy="7.600" r="1.200" fill="#a78bfa"/>
+  </symbol>
+  <symbol id="i-sparkle" viewBox="0 0 24 24">
+    <path d="M12 0c.7 6.600 5.400 11.300 12 12-6.600.7-11.300 5.400-12 12-.7-6.600-5.400-11.300-12-12C6.600 11.300 11.300 6.600 12 0z" fill="url(#g)"/>
+  </symbol>
+</defs>
+</svg>
+
+<div class="bg" aria-hidden="true">
+  <svg class="sp s1"><use href="#i-sparkle"/></svg>
+  <svg class="sp s2"><use href="#i-sparkle"/></svg>
+  <svg class="sp s3"><use href="#i-sparkle"/></svg>
+  <svg class="sp s4"><use href="#i-sparkle"/></svg>
+</div>
+
+<main class="page">
+
+  <header class="top">
+    <a class="logo" href="/" aria-label="PrivetNet">
+      <svg class="logo-mark"><use href="#i-logo"/></svg>
+      <span>Privet<b>Net</b></span>
+    </a>
+  </header>
+
+  <section class="hero">
+    <div class="hero-text">
+      <p class="pill"><svg><use href="#i-sparkle"/></svg>Простой принцип — большая разница</p>
+      <h1>Не пиши просто<br><span>«Привет»</span></h1>
+      <p class="lead">Сразу пиши по делу. Это сэкономит время,<br>не раздражает и делает общение комфортнее.</p>
+    </div>
+    <img class="cat" src="/assets/cat.png" width="585" height="375" alt="Чёрный кот в тёмных очках с кружкой">
+  </section>
+
+  <section class="cards">
+
+    <article class="card c-problem">
+      <h2><svg class="ico-h"><use href="#i-alert"/></svg>В чём проблема?</h2>
+      <p class="muted">Сообщения вроде «Привет», «Ты тут?»<br>или «Есть минутка?» — это:</p>
+      <ul class="xlist">
+        <li><svg><use href="#i-x"/></svg>Занимают время</li>
+        <li><svg><use href="#i-x"/></svg>Заставляют гадать, что нужно</li>
+        <li><svg><use href="#i-x"/></svg>Заваливают чаты лишними сообщениями</li>
+      </ul>
+      <p class="hint"><svg><use href="#i-info"/></svg><span>Вместо этого сразу пиши <b>суть вопроса!</b></span></p>
+    </article>
+
+    <article class="card c-how">
+      <h2><svg class="ico-h"><use href="#i-check"/></svg>Как надо?</h2>
+      <div class="how">
+        <div class="how-bad">
+          <span class="tag tag-bad">Плохо <i>✕</i></span>
+          <div class="bubble">Привет! <time>14:32</time></div>
+          <div class="bubble">Ты тут? <time>14:33</time></div>
+          <div class="bubble">Есть минутка? <time>14:34</time></div>
+        </div>
+        <svg class="arrow" viewBox="0 0 48 16" aria-hidden="true"><path d="M1 8h44M38 1l7 7-7 7" fill="none" stroke="#b7aedb" stroke-width="1.600" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <div class="how-good">
+          <span class="tag tag-good">Хорошо <i>✓</i></span>
+          <div class="bubble good">Можешь скинуть ссылку на билд? <time>14:32 <em>✓✓</em></time></div>
+        </div>
+      </div>
+    </article>
+
+    <article class="card c-why">
+      <h2><svg class="ico-h"><use href="#i-star"/></svg>Почему это важно?</h2>
+      <div class="why">
+        <div class="why-item">
+          <svg><use href="#i-bolt"/></svg>
+          <h3>Экономия времени</h3>
+          <p>Меньше лишних сообщений — больше полезного общения.</p>
+        </div>
+        <div class="why-item">
+          <svg><use href="#i-people"/></svg>
+          <h3>Комфорт в общении</h3>
+          <p>Никого не приходится заставлять гадать.</p>
+        </div>
+        <div class="why-item">
+          <svg><use href="#i-heart"/></svg>
+          <h3>Уважение к собеседнику</h3>
+          <p>Ты ценишь его время и внимание.</p>
+        </div>
+      </div>
+      <div class="order">
+        <svg><use href="#i-box"/></svg>
+        <div><h3>Порядок в чатах</h3><p>Только важное и содержательное общение.</p></div>
+      </div>
+    </article>
+
+  </section>
+
+  <section class="banner">
+    <svg class="banner-ico"><use href="#i-logo"/></svg>
+    <div>
+      <h2>Давай сделаем интернет лучше вместе!</h2>
+      <p>Пиши по делу, будь вежливым и уважай чужое время.</p>
+    </div>
+  </section>
+
+  <footer class="foot">
+    <a class="logo small" href="/" aria-label="PrivetNet">
+      <svg class="logo-mark"><use href="#i-logo"/></svg>
+      <span>Privet<b>Net</b></span>
+    </a>
+  </footer>
+
+</main>
+
+<script src="/app.js" defer></script>
+</body>
+</html>

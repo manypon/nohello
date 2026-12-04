@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>PrivetNet — статистика</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/admin.css">
+</head>
+<body>
+
+<main id="login" class="login" hidden>
+  <form id="login-form" class="panel login-box" autocomplete="off">
+    <h1>Вход</h1>
+    <p class="sub">Статистика PrivetNet</p>
+    <label for="pw">Пароль</label>
+    <input id="pw" type="password" autocomplete="current-password" required autofocus>
+    <p id="login-err" class="err" role="alert"></p>
+    <button type="submit">Войти</button>
+  </form>
+</main>
+
+<main id="dash" class="wrap" hidden>
+  <header class="bar">
+    <h1>Статистика</h1>
+    <div class="bar-r">
+      <div class="seg" id="range" role="group" aria-label="Период">
+        <button data-d="7">7 дней</button>
+        <button data-d="30" class="on">30 дней</button>
+        <button data-d="90">90 дней</button>
+      </div>
+      <button id="logout" class="ghost">Выйти</button>
+    </div>
+  </header>
+
+  <section class="tiles">
+    <div class="panel tile"><span>Визиты сегодня</span><b id="t-v">—</b></div>
+    <div class="panel tile"><span>Уникальные сегодня</span><b id="t-u">—</b></div>
+    <div class="panel tile"><span>Визитов за всё время</span><b id="t-vt">—</b></div>
+    <div class="panel tile"><span>Уникальных за всё время</span><b id="t-ut">—</b></div>
+  </section>
+
+  <section class="panel chart-panel">
+    <div class="legend">
+      <span><i class="k-v"></i>Визиты</span>
+      <span><i class="k-u"></i>Уникальные</span>
+    </div>
+    <div id="chart" class="chart"></div>
+    <div id="tip" class="tip" hidden></div>
+  </section>
+
+  <section class="panel">
+    <table>
+      <thead><tr><th>Дата</th><th class="r">Визиты</th><th class="r">Уникальные</th></tr></thead>
+      <tbody id="rows"></tbody>
+    </table>
+  </section>
+
+  <p class="note">Данные анонимные: не хранятся ни IP, ни cookie, ни идентификаторы. «Уникальный» — браузер, который впервые зашёл в этот день (за всё время — впервые зашёл вообще). Границы дня — по часовому поясу сервера статистики.</p>
+</main>
+
+<script src="/admin.js" defer></script>
+</body>
+</html>
